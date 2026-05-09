@@ -41,9 +41,9 @@ Use local environment variables or a private password manager. Recommended file:
 Minimum variables:
 
 ```bash
-AFIP_CUIT="..."
-AFIP_PASSWORD="..."
-AFIP_REPRESENTED_NAME="..."
+AFIP_CUIT=""
+AFIP_PASSWORD=""
+AFIP_REPRESENTED_NAME=""
 AFIP_PDF_DIR="$HOME/Documents/afip-facturas"
 
 AFIP_POINT_OF_SALE_VALUE="2"
